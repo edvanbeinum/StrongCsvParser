@@ -4,7 +4,7 @@ import Testing
 
 /// Runs the parser over the bundled synthetic export — a full-size file
 /// mirroring the structure of a real Strong export (see
-/// Scripts/generate-fixture.py). Guards against regressions that only
+/// Scripts/generate-fixture.swift). Guards against regressions that only
 /// show up at scale or across many sessions.
 struct EndToEndTests {
 
